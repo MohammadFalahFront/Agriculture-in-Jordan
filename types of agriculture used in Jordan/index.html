@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- icon -->
+     <link rel="icon" href="../img/logo.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jordanian food security</title>
+    <!-- css -->
+    <link rel="stylesheet" href="../main.css" />
+    <link rel="stylesheet" href="./index.css" />
+      <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="../components/navbar.js" defer data-base=".."></script>
+    <script src="../components/footer.js" defer data-base=".."></script>
+    <script src="../components/scroll-progress.js" defer></script>
+</head>
+
+<body>
+
+    <div data-component="navbar"></div>
+
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Agriculture Statistics in Jordan</h1>
+            <p>Comprehensive data and insights into Jordan's agricultural landscape</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="intro-text">
+            <p>Jordan's agricultural sector represents a cornerstone of the nation's economy and food security. The following data reveals the resilience and potential of Jordanian agriculture.</p>
+        </div>
+
+        <div class="stats-highlights">
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-tractor"></i></div>
+                <div class="stat-value">4.2%</div>
+                <div class="stat-label">Contribution to GDP</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-users"></i></div>
+                <div class="stat-value">15.7%</div>
+                <div class="stat-label">Of Workforce Employed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon"><i class="fas fa-chart-line"></i></div>
+                <div class="stat-value">+3.5%</div>
+                <div class="stat-label">Annual Growth Rate</div>
+            </div>
+        </div>
+
+        <div class="charts-grid">
+            <div class="chart-container">
+                <h3 class="chart-title">Agricultural Land Distribution</h3>
+                <div class="chart-wrapper">
+                    <canvas id="landChart"></canvas>
+                </div>
+            </div>
+            
+            <div class="chart-container">
+                <h3 class="chart-title">Crop Production Trends</h3>
+                <div class="chart-wrapper">
+                    <canvas id="productionChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h2>Historical Context & Future Projections</h2>
+            <div class="info-content">
+                <p>Jordan's agricultural history is a testament to human ingenuity in the face of geographical challenges. From ancient water management systems to modern precision agriculture, the sector has continuously evolved.</p>
+            </div>
+        </div>
+    </div>
+
+    <div data-component="footer"></div>
+<script src="index.js"></script>
+</body>
+</html>
+
+
+
+
+

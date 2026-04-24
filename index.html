@@ -1,0 +1,114 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jordanian Food Security</title>
+    <link rel="stylesheet" href="./main.css">
+    <link rel="stylesheet" href="./index.css">
+    <link rel="icon" href="img/logo.png">
+    <script src="./components/navbar.js" defer data-base="."></script>
+    <script src="./components/footer.js" defer data-base="."></script>
+    <script src="../components/scroll-progress.js" defer></script>
+</head>
+<body>
+    <div data-component="navbar"></div>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Jordanian Food Security Platform</h1>
+            <p>Unified access to statistics, irrigation methods, key crops and plants, vertical farming initiatives, and plant health programs across Jordan.</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="sections-grid">
+            <div class="section-card" id="agriculture-stats">
+                <div class="card-icon"><i class="fas fa-chart-bar"></i></div>
+                <h3>Agriculture Statistics in Jordan</h3>
+                <p>Explore historical and current indicators covering land usage, productivity, workforce participation, and regional performance trends.</p>
+            </div>
+
+            <div class="section-card" id="irrigation">
+                <div class="card-icon"><i class="fas fa-tint"></i></div>
+                <h3>Irrigation Systems in Jordan</h3>
+                <p>Dive into smart irrigation strategies, desert farming pilots, and national programs that optimise every drop of water.</p>
+            </div>
+
+            <div class="section-card" id="crops">
+                <div class="card-icon"><i class="fas fa-apple-alt"></i></div>
+                <h3>Available and Rare Crops</h3>
+                <p>Review staple and speciality crops that sustain food supply chains and open export opportunities for the kingdom.</p>
+            </div>
+
+            <div class="section-card" id="plants">
+                <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                <h3>Available and Rare Plants</h3>
+                <p>Catalogue medicinal, aromatic, and endangered plants with guidance on conservation and sustainable cultivation.</p>
+            </div>
+
+            <div class="section-card" id="vertical">
+                <div class="card-icon"><i class="fas fa-arrow-up"></i></div>
+                <h3>Vertical Farming</h3>
+                <p>Discover innovation hubs and mixed-use facilities pioneering controlled-environment agriculture in Jordanian cities.</p>
+            </div>
+
+            <div class="section-card" id="diseases">
+                <div class="card-icon"><i class="fas fa-bug"></i></div>
+                <h3>Plant Diseases</h3>
+                <p>Stay ahead of emerging plant health risks through integrated pest management dashboards and early-warning alerts.</p>
+            </div>
+        </div>
+    </div>
+<!-- Suggestions Section with Dark Mode -->
+<section class="suggestions-section" id="suggestionsSection">
+    <div class="suggestions-container">
+        <!-- Dark Mode Toggle Button -->
+       
+        
+        <h2>Share Your Ideas</h2>
+        <p class="suggestions-subtitle">Help us improve Jordanian agriculture with your suggestions</p>
+        
+        <div class="suggestions-grid">
+            <div class="suggestion-card">
+                <div class="suggestion-icon">💡</div>
+                <h3>Innovation Ideas</h3>
+                <p>Share your creative solutions for sustainable farming</p>
+                <button class="suggestion-btn" onclick="openSuggestionForm('innovation')">Suggest Idea</button>
+            </div>
+            <div class="suggestion-card">
+                <div class="suggestion-icon">🌱</div>
+                <h3>Crop Suggestions</h3>
+                <p>Recommend new crops suitable for Jordan's climate</p>
+                <button class="suggestion-btn" onclick="openSuggestionForm('crops')">Suggest Crop</button>
+            </div>
+            
+            <div class="suggestion-card">
+                <div class="suggestion-icon">💧</div>
+                <h3>Water Solutions</h3>
+                <p>Propose efficient irrigation and water management ideas</p>
+                <button class="suggestion-btn" onclick="openSuggestionForm('water')">Suggest Solution</button>
+            </div>
+        </div>
+        
+        <div class="suggestion-form" id="suggestionForm">
+            <h3>Share Your Suggestion</h3>
+            <form id="suggestionFormContent">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your suggestion..." rows="4" required ></textarea>
+                <div class="form-buttons">
+                    <button type="submit" class="submit-btn">Submit Suggestion</button>
+                    <button type="button" class="cancel-btn" onclick="closeSuggestionForm()">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+    <div data-component="footer"></div>
+    <script src="index.js"></script>
+</body>
+</html>
+
+
